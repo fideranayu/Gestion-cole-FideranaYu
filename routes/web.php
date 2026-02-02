@@ -1,9 +1,11 @@
 <?php
 
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\HomeController;
 use App\Http\Controllers\StudentController;
 use Illuminate\Foundation\Application;
 use Illuminate\Support\Facades\Route;
+
 use Inertia\Inertia;
 
 Route::get('/', function () {
@@ -50,3 +52,10 @@ Route::get('/dashboard', function () {
     }
     return inertia('Dashboard');
 })->middleware('auth')->name('dashboard');
+
+
+
+
+
+Route::get('/', [HomeController::class, 'index'])->name('home');
+

@@ -6,7 +6,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class Student extends Model
 {
-    protected $fillable = ['user_id', 'matricule', 'classe', 'date_naissance'];
+    protected $fillable = [
+        'name',
+        'email',
+        'classe'
+    ];
 
     public function notes()
     {
